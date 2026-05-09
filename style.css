@@ -1,0 +1,212 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+body{
+  margin: 0;
+}
+
+*{
+  margin: 1;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*Styling HTML elements*/
+h1, h2{
+  font-family: "Mulish", "sans-serif";
+  font-weight: 900;
+  text-align: start;
+}
+
+h1{
+  font-size: 200%;
+  padding-bottom: 30px;
+  margin-top: 0.5rem;
+  padding-left: 0.5rem;
+}
+
+h2{
+  font-size: 180%;
+}
+
+
+h3{
+  font-family: "Mulish", "sans-serif";
+  font-weight: 800;
+  font-size: 23px;
+}
+
+p, h4{
+  font-family: "League Spartan", "sans-serif";
+  font-weight: 400;
+  text-align: start;
+  font-size: 20px;
+}
+
+a{
+  text-decoration: none;
+}
+
+.product-anchor:hover, 
+.product-anchor:focus{
+  color: #ff0000;
+}
+
+header{
+  background-color: #D9D9D9;
+  height: 3.5rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+input{
+  font-family: "League Spartan", "sans-serif";
+  border: none;
+  width: 11rem;
+  height: 2rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  background-color: #D9D9D9;
+  color: #000000;
+}
+
+input:focus{
+  border: 2px, solid #000000;
+}
+
+input::placeholder{
+  color: #5E5E5E;
+}
+
+/*styling classes*/
+
+.title a:focus,
+.title a:hover{
+  color: #ff0000;
+}
+
+.grey-button,
+.green-button{
+  font-family: "League Spartan" ,"sans-serif";
+  font-weight: bold;
+  font-size: 25px;
+  text-decoration: none;
+  border-radius: 4px; 
+  padding: 7.5px 80px;
+}
+
+.grey-button{
+  background-color: #D9D9D9;
+  color: #000000;
+  margin-top: 1rem;
+}
+.green-button{
+  background-color: #14A519;
+  color: #000000;
+}
+
+.grey-button:hover{
+  background-color: #999898;
+  color: #000000;
+  margin-top: 1rem;
+}
+.green-button:hover{
+  background-color: #0F8515;
+  color: #000000;
+}
+
+.grey-button:focus,
+.green-button:focus{
+  outline: 2px solid #000000;
+}
+
+
+.home-image{
+  height:350px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.products-container{
+  display:flex;
+  justify-content: center;
+  padding: 20px;
+  gap: 2rem;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.product-icon{
+  width:12rem;
+  height: 12rem;
+  background-color: grey;
+  border-radius: 12px;
+}
+
+.clickable .product-icon:hover{
+  background-color: #000000;  
+}
+
+.clickable a:focus .product-icon{
+  background-color: #000000;  
+}
+
+.space{
+  margin-bottom: 3rem;
+}
+
+.account-logo img{
+  width: 50px;
+  height:auto;
+}
+
+.account-logo a:focus,
+.account-logo a:hover{
+  background-color: yellow;
+}
+
+.input-container-row{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.input-container-column{
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+}
+
+/*Flexbox elements*/
+.categories{
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.center{
+  display: flex;
+  justify-content: center;
+}
+
+.center-main{
+  /*min-height: calc(100vh - 3.5rem);*/
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.align-left{
+  display: flex;
+  align-items: flex-start;
+}
+
+.container{
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+}
